@@ -1,0 +1,32 @@
+{
+  "name": "Acta oficial · APE Vic Litoral",
+  "short_name": "Acta",
+  "description": "Acta oficial de los concursos de eging de la Associació de Pesca Esportiva Vic Litoral.",
+  "id": "./",
+  "start_url": "./?abrir=1",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b2f45",
+  "theme_color": "#1f6a8c",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
